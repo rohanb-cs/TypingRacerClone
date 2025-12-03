@@ -2,7 +2,7 @@
 
 ## Project Description
 
-This project implements a simple typing speed test application (MonkeyType clone) using Python, data structures, and algorithms learned in CS313E. The application allows users to type a given text for 30 seconds and tracks their words per minute (WPM) and accuracy.
+This project implements a simple typing speed test application (MonkeyType clone) using Python, data structures, and algorithms learned in CS313E. The application allows users to type a given text for 15 seconds and tracks their words per minute (WPM) and accuracy.
 
 ## Project Components
 
